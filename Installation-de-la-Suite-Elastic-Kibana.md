@@ -117,7 +117,11 @@ Ces étapes installent les composants **Elasticsearch** et **Kibana** (version 8
 2.  Accédez à l'URL : `http://[IP_de_votre_VM]:5601`
 3.  Connectez-vous avec l'utilisateur **`elastic`** et le mot de passe généré précédemment.
 
-La **Pile Elastic** est opérationnelle et prête à recevoir les données du Wazuh Manager (prochaine étape).
+La **Pile Elastic** est opérationnelle et prête à recevoir les données de Snort (prochaine étape).
+
+<img width="1236" height="797" alt="Screenshot from 2025-10-03 05-30-44" src="https://github.com/user-attachments/assets/9b31f5e6-4045-4d6c-b83f-704ab06f8939" />
+
+<img width="1844" height="909" alt="Screenshot from 2025-10-06 06-13-01" src="https://github.com/user-attachments/assets/22cb3c6e-5df1-4eea-8aff-983032966384" />
 
 
 
